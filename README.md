@@ -10,11 +10,25 @@ A one-page dashboard of a textile Material Yield and Waste Audit (November 2026,
 
 Colours: red means urgent and far over the limit, orange means slightly over, green means within the limit.
 
+## View it
+
+Live page: https://salikahmed595.github.io/VISUAL-DASHBOARD-OF-TEXTILE/
+
+To run it on your own machine, serve the folder (opening `index.html` straight from disk won't work, because the page loads its data files):
+
+```
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
 ## Files
 
 | Path | What it is |
 |---|---|
-| `dashboard/index.html` | The dashboard page. It is written for Claude's Data dashboard runtime (`dash.data`, `dash.calc`, `dash.draw`, plus d3 v7), so it does not run on its own when opened in a browser. |
+| `index.html` | The stand-alone page. It loads d3 v7.9.0 (pinned, with an integrity hash), the runtime shim and the dashboard below. |
+| `standalone/dash-shim.js` | A small stand-in for Claude's dashboard runtime (`dash.data`, `dash.calc`, `dash.draw`) that reads the JSON files. |
+| `dashboard/index.html` | The dashboard itself. The same file also runs inside Claude's Data dashboard. |
 | `data/*.json` | The figures the page reads, copied from the audit report. `hotspots.json` (loss per kg by line) is kept as data but no longer drawn. |
 | `data/build.py` | The script that wrote those JSON files from the report's figures. |
 
