@@ -1,0 +1,17 @@
+[
+ {
+  "period": "November 2026",
+  "yield_pct": 91.5,
+  "yield_target": 94.0,
+  "waste_cost_pct": 5.8,
+  "waste_limit": 4.5,
+  "net_waste_pkr": 6841388,
+  "rec_low_month": 2258912,
+  "rec_high_month": 3285416,
+  "rec_low_year": 27106946,
+  "rec_high_year": 39424991,
+  "first_grade_pct": 91.5,
+  "conversion_loss_pct": 8.1,
+  "unaccounted_pct": 0.4
+ }
+]

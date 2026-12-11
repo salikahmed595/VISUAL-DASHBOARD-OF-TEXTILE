@@ -1,0 +1,58 @@
+[
+ {
+  "category": "Cutting end loss",
+  "qty_kg": 1479,
+  "gross_pkr": 1477536,
+  "recovery_pkr": 369290,
+  "net_loss_pkr": 1108246
+ },
+ {
+  "category": "Cutting remnant",
+  "qty_kg": 1023,
+  "gross_pkr": 1024519,
+  "recovery_pkr": 242535,
+  "net_loss_pkr": 781984
+ },
+ {
+  "category": "Excess production",
+  "qty_kg": 323,
+  "gross_pkr": 343659,
+  "recovery_pkr": 81170,
+  "net_loss_pkr": 262489
+ },
+ {
+  "category": "Fabric defect",
+  "qty_kg": 1711,
+  "gross_pkr": 1717760,
+  "recovery_pkr": 80570,
+  "net_loss_pkr": 1637190
+ },
+ {
+  "category": "Sampling",
+  "qty_kg": 283,
+  "gross_pkr": 288078,
+  "recovery_pkr": 0,
+  "net_loss_pkr": 288078
+ },
+ {
+  "category": "Second grade",
+  "qty_kg": 3256,
+  "gross_pkr": 3293858,
+  "recovery_pkr": 2343383,
+  "net_loss_pkr": 950475
+ },
+ {
+  "category": "Shrinkage",
+  "qty_kg": 1153,
+  "gross_pkr": 1159522,
+  "recovery_pkr": 0,
+  "net_loss_pkr": 1159522
+ },
+ {
+  "category": "Trial lot",
+  "qty_kg": 160,
+  "gross_pkr": 157408,
+  "recovery_pkr": 0,
+  "net_loss_pkr": 157408
+ }
+]

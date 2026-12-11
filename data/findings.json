@@ -1,0 +1,176 @@
+[
+ {
+  "id": "F01",
+  "finding": "Scrap and remnants written off",
+  "tier": "Plan",
+  "excess_pkr": 1922133,
+  "rec_low": 895703,
+  "rec_high": 1280130,
+  "per_year_mid": 13055001,
+  "score": 6.8,
+  "owner": "Stores / commercial manager",
+  "deadline_days": 30,
+  "kpi": "Scrap recovery rate above 70%",
+  "problem": "PKR 3,137,046 of scrap and remnants is written off instead of sold.",
+  "actions": [
+   "Sign a scrap-buyer contract — collect offers from three buyers",
+   "Segregate waste at source: cutting remnant, fabric defect, sampling, shrinkage, trial lot",
+   "Sell it instead of writing it off and track recovery per category every month"
+  ]
+ },
+ {
+  "id": "F02",
+  "finding": "Seconds sold below standard price",
+  "tier": "Plan",
+  "excess_pkr": 765875,
+  "rec_low": 229763,
+  "rec_high": 382938,
+  "per_year_mid": 3676200,
+  "score": 6.3,
+  "owner": "Sales head with QC",
+  "deadline_days": 30,
+  "kpi": "Weighted seconds discount below 15%",
+  "problem": "Seconds sell 28.6% below standard price; the allowed discount is 15%.",
+  "actions": [
+   "Set a price list and an approval step for seconds (Fleece, Pique, Rib/Interlock, Single Jersey)",
+   "Offer every lot to at least three buyers",
+   "Re-inspect grading on a sample of each lot"
+  ]
+ },
+ {
+  "id": "F03",
+  "finding": "Poly-Cotton Yarn 20/1 overuse on line K3",
+  "tier": "Plan",
+  "excess_pkr": 1218112,
+  "rec_low": 730867,
+  "rec_high": 974490,
+  "per_year_mid": 10232141,
+  "score": 5.5,
+  "owner": "Knitting/production manager with planning",
+  "deadline_days": 30,
+  "kpi": "Poly-Cotton Yarn 20/1 variance below 2%",
+  "problem": "Poly-Cotton Yarn 20/1 is issued 5.7% above standard on K3.",
+  "actions": [
+   "Re-check the standard rate (BOM) for Poly-Cotton Yarn 20/1",
+   "Weigh the issue at the store on line K3",
+   "Hold a weekly review of issue vs standard per order"
+  ]
+ },
+ {
+  "id": "F04",
+  "finding": "Reactive Dye (blend) overuse on line D2",
+  "tier": "Monitor",
+  "excess_pkr": 264280,
+  "rec_low": 158568,
+  "rec_high": 211424,
+  "per_year_mid": 2219956,
+  "score": 4.5,
+  "owner": "Dye-house manager with the lab",
+  "deadline_days": 30,
+  "kpi": "Issue vs recipe below 3%",
+  "problem": "Reactive Dye (blend) is issued 9.1% above recipe on D2.",
+  "actions": [
+   "Add recipe dosing control on D2: auto-dispense or weigh-and-confirm each batch",
+   "Alert when dosing is more than 3% above recipe"
+  ]
+ },
+ {
+  "id": "F05",
+  "finding": "Finished-goods stock shortage",
+  "tier": "Monitor",
+  "excess_pkr": 151049,
+  "rec_low": 30210,
+  "rec_high": 75525,
+  "per_year_mid": 634406,
+  "score": 4.5,
+  "owner": "Warehouse manager",
+  "deadline_days": 21,
+  "kpi": "FG stock accuracy above 98%",
+  "problem": "FG count is below system stock on 3 orders (153 kg short).",
+  "actions": [
+   "Run a weekly cycle count on finished goods",
+   "Reconcile dispatch gate passes with system sales the same day"
+  ]
+ },
+ {
+  "id": "F06",
+  "finding": "Unaccounted material",
+  "tier": "Monitor",
+  "excess_pkr": 379210,
+  "rec_low": 113763,
+  "rec_high": 227526,
+  "per_year_mid": 2047733,
+  "score": 4.4,
+  "owner": "Cost accountant with stores",
+  "deadline_days": 45,
+  "kpi": "Unaccounted material below 0.5%",
+  "problem": "3 orders have 384 kg issued that is in neither verified output nor QC records.",
+  "actions": [
+   "Start a lot-wise material balance at order close (issued = good output + QC + scrap)",
+   "Add a gate-pass check for scrap and sample removals"
+  ]
+ },
+ {
+  "id": "F07",
+  "finding": "RM ledger vs ERP gap: CVC Yarn 28/1",
+  "tier": "Monitor",
+  "excess_pkr": 0,
+  "rec_low": 0,
+  "rec_high": 0,
+  "per_year_mid": 0,
+  "score": 4.2,
+  "owner": "",
+  "deadline_days": null,
+  "kpi": "",
+  "problem": "The RM ledger is 310 kg (PKR 280,550) below ERP for CVC Yarn 28/1. It is a control fix with no recoverable value.",
+  "actions": []
+ },
+ {
+  "id": "F08",
+  "finding": "Glauber Salt overuse on line D2",
+  "tier": "Monitor",
+  "excess_pkr": 43995,
+  "rec_low": 26397,
+  "rec_high": 35196,
+  "per_year_mid": 369560,
+  "score": 4.1,
+  "owner": "Dye-house manager with the lab",
+  "deadline_days": 30,
+  "kpi": "Glauber Salt issue vs recipe below 3%",
+  "problem": "Glauber Salt is issued 5.4% above recipe on D2.",
+  "actions": [
+   "Add recipe dosing control on D2: auto-dispense or weigh-and-confirm each batch",
+   "Alert when dosing is more than 3% above recipe"
+  ]
+ },
+ {
+  "id": "F09",
+  "finding": "Cotton Combed Yarn 30/1 overuse on line K2",
+  "tier": "Monitor",
+  "excess_pkr": 104055,
+  "rec_low": 62433,
+  "rec_high": 83244,
+  "per_year_mid": 874065,
+  "score": 3.5,
+  "owner": "",
+  "deadline_days": null,
+  "kpi": "",
+  "problem": "Overuse on line K2. The report gives no separate recommendation.",
+  "actions": []
+ },
+ {
+  "id": "F10",
+  "finding": "CVC Yarn 28/1 overuse on line K2",
+  "tier": "Monitor",
+  "excess_pkr": 18679,
+  "rec_low": 11208,
+  "rec_high": 14943,
+  "per_year_mid": 156905,
+  "score": 3.4,
+  "owner": "",
+  "deadline_days": null,
+  "kpi": "",
+  "problem": "Overuse on line K2. The report gives no separate recommendation.",
+  "actions": []
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "metric": "Material yield",
+  "result": "91.5%",
+  "threshold": "≥ 94.0%",
+  "direction": "min",
+  "result_value": 91.5,
+  "limit_value": 94.0
+ },
+ {
+  "metric": "Waste cost % of material cost",
+  "result": "5.8%",
+  "threshold": "≤ 4.5%",
+  "direction": "max",
+  "result_value": 5.8,
+  "limit_value": 4.5
+ },
+ {
+  "metric": "Seconds and downgrade rate",
+  "result": "3.0%",
+  "threshold": "≤ 2.5%",
+  "direction": "max",
+  "result_value": 3.0,
+  "limit_value": 2.5
+ },
+ {
+  "metric": "Weighted seconds discount",
+  "result": "28.6%",
+  "threshold": "≤ 15.0%",
+  "direction": "max",
+  "result_value": 28.6,
+  "limit_value": 15.0
+ },
+ {
+  "metric": "Yarn consumption variance",
+  "result": "3.1%",
+  "threshold": "≤ 2.0%",
+  "direction": "max",
+  "result_value": 3.1,
+  "limit_value": 2.0
+ },
+ {
+  "metric": "Chemical vs recipe variance",
+  "result": "4.1%",
+  "threshold": "≤ 3.0%",
+  "direction": "max",
+  "result_value": 4.1,
+  "limit_value": 3.0
+ },
+ {
+  "metric": "Scrap and remnant recovery rate",
+  "result": "12.8%",
+  "threshold": "≥ 70%",
+  "direction": "min",
+  "result_value": 12.8,
+  "limit_value": 70.0
+ },
+ {
+  "metric": "Unaccounted material",
+  "result": "0.43%",
+  "threshold": "≤ 0.5%",
+  "direction": "max",
+  "result_value": 0.43,
+  "limit_value": 0.5
+ },
+ {
+  "metric": "FG stock accuracy",
+  "result": "98.9%",
+  "threshold": "≥ 98%",
+  "direction": "min",
+  "result_value": 98.9,
+  "limit_value": 98.0
+ },
+ {
+  "metric": "RM stock accuracy",
+  "result": "99.3%",
+  "threshold": "≥ 98%",
+  "direction": "min",
+  "result_value": 99.3,
+  "limit_value": 98.0
+ },
+ {
+  "metric": "RM ledger vs ERP gap",
+  "result": "−310 kg / PKR −280,550",
+  "threshold": "= 0",
+  "direction": "zero",
+  "result_value": -310,
+  "limit_value": 0
+ },
+ {
+  "metric": "Cutting loss % (marker-efficiency proxy)",
+  "result": "2.18%",
+  "threshold": "info only",
+  "direction": "info",
+  "result_value": 2.18,
+  "limit_value": null
+ },
+ {
+  "metric": "True marker efficiency",
+  "result": "Not calculated",
+  "threshold": "needs CAD marker data",
+  "direction": "gap",
+  "result_value": null,
+  "limit_value": null
+ }
+]

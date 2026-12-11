@@ -1,0 +1,42 @@
+[
+ {
+  "line": "F1",
+  "index": 1.58
+ },
+ {
+  "line": "SMP",
+  "index": 1.51
+ },
+ {
+  "line": "F2",
+  "index": 1.37
+ },
+ {
+  "line": "C1",
+  "index": 1.28
+ },
+ {
+  "line": "K1",
+  "index": 0.98
+ },
+ {
+  "line": "C2",
+  "index": 0.96
+ },
+ {
+  "line": "K2",
+  "index": 0.84
+ },
+ {
+  "line": "D1",
+  "index": 0.8
+ },
+ {
+  "line": "K3",
+  "index": 0.78
+ },
+ {
+  "line": "D2",
+  "index": 0.76
+ }
+]

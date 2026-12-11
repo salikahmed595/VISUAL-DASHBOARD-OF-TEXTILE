@@ -1,0 +1,56 @@
+[
+ {
+  "material": "Poly-Cotton Yarn 20/1",
+  "kind": "yarn",
+  "standard_pkr": 32614400,
+  "issued_pkr": 34484800,
+  "variance_pkr": 1870400,
+  "variance_pct": 5.7,
+  "limit_pct": 2.0
+ },
+ {
+  "material": "Reactive Dye (blend)",
+  "kind": "chemical",
+  "standard_pkr": 9139950,
+  "issued_pkr": 9587400,
+  "variance_pkr": 447450,
+  "variance_pct": 4.9,
+  "limit_pct": 3.0
+ },
+ {
+  "material": "Glauber Salt",
+  "kind": "chemical",
+  "standard_pkr": 3976680,
+  "issued_pkr": 4094232,
+  "variance_pkr": 117552,
+  "variance_pct": 3.0,
+  "limit_pct": 3.0
+ },
+ {
+  "material": "CVC Yarn 28/1",
+  "kind": "yarn",
+  "standard_pkr": 31247840,
+  "issued_pkr": 31868670,
+  "variance_pkr": 620830,
+  "variance_pct": 2.0,
+  "limit_pct": 2.0
+ },
+ {
+  "material": "Cotton Combed Yarn 30/1",
+  "kind": "yarn",
+  "standard_pkr": 35341800,
+  "issued_pkr": 35969245,
+  "variance_pkr": 627445,
+  "variance_pct": 1.8,
+  "limit_pct": 2.0
+ },
+ {
+  "material": "Silicone Softener",
+  "kind": "chemical",
+  "standard_pkr": 1004860,
+  "issued_pkr": 1013320,
+  "variance_pkr": 8460,
+  "variance_pct": 0.8,
+  "limit_pct": 3.0
+ }
+]
