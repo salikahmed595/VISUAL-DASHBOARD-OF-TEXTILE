@@ -44,6 +44,14 @@
     data: data,
     calc: function (id, opts) { calcs[id] = opts; },
     draw: function (name, fn) { draws.push([name, fn]); },
+    // Not part of Claude's runtime: reruns one drawing (used by the unit switch).
+    rerun: function (name) {
+      draws.filter(function (d) { return d[0] === name; }).forEach(function (d) {
+        document.querySelectorAll('[data-draw="' + name + '"]').forEach(function (el) {
+          try { d[1](el); } catch (e) { console.error('Drawing "' + name + '" failed:', e); }
+        });
+      });
+    },
     onData: function (fn) { fn(); },
     params: function () { return {}; }
   };
